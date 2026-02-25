@@ -13,7 +13,7 @@ namespace MyCalc.ModelsLogic
             {
                 try
                 {
-                    display = new DataTable().Compute(display, null).ToString() ?? string.Empty;
+                    display = dt.Compute(display, null).ToString() ?? string.Empty;
                 }
                 catch
                 {
