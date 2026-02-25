@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MyXmlCalc.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <ScrollView HorizontalOptions="Center">
+        <Grid
+            ColumnDefinitions="Auto,Auto,Auto,Auto"
+            ColumnSpacing="4"
+            RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto"
+            RowSpacing="4"
+            HorizontalOptions="Center">
+            <Label x:Name="lblDisplay" Grid.ColumnSpan="4" FontSize="30" HorizontalTextAlignment="Center" />
+            <Button
+                Grid.Row="1"
+                Clicked="Button_Clicked"
+                Text="7" />
+            <Button
+                Grid.Row="1"
+                Grid.Column="1"
+                Clicked="Button_Clicked"
+                Text="8" />
+            <Button
+                Grid.Row="1"
+                Grid.Column="2"
+                Clicked="Button_Clicked"
+                Text="9" />
+            <Button
+                Grid.Row="1"
+                Grid.Column="3"
+                Clicked="Button_Clicked"
+                Text="/" />
+            <Button 
+                Grid.Row="2"
+                Clicked="Button_Clicked"
+                Text="4" />
+            <Button
+                Grid.Row="2"
+                Grid.Column="1"
+                Clicked="Button_Clicked"
+                Text="5" />
+            <Button
+                Grid.Row="2"
+                Grid.Column="2"
+                Clicked="Button_Clicked"
+                Text="6" />
+            <Button
+                Grid.Row="2"
+                Grid.Column="3"
+                Clicked="Button_Clicked"
+                Text="*" />
+            <Button
+                Grid.Row="3"
+                Clicked="Button_Clicked"
+                Text="1" />
+            <Button
+                Grid.Row="3"
+                Grid.Column="1"
+                Clicked="Button_Clicked"
+                Text="2" />
+            <Button
+                Grid.Row="3"
+                Grid.Column="2"
+                Clicked="Button_Clicked"
+                Text="3" />
+            <Button
+                Grid.Row="3"
+                Grid.Column="3"
+                Clicked="Button_Clicked"
+                Text="-" />
+            <Button
+                Grid.Row="4"
+                Clicked="Button_Clicked"
+                Text="C" />
+            <Button
+                Grid.Row="4"
+                Grid.Column="1"
+                Clicked="Button_Clicked"
+                Text="0" />
+            <Button
+                Grid.Row="4"
+                Grid.Column="2"
+                Clicked="Button_Clicked"
+                Text="=" />
+            <Button
+                Grid.Row="4"
+                Grid.Column="3"
+                Clicked="Button_Clicked"
+                Text="+" />
+        </Grid>
+    </ScrollView>
+</ContentPage>

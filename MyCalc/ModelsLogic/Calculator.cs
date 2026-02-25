@@ -21,7 +21,7 @@ namespace MyCalc.ModelsLogic
                 }
             }
             else
-                display = display == Keys.Error ? newData : display + " " + newData;
+                display = display == Keys.Error ? newData : display + newData;
             DisplayChanged?.Invoke(this, display);
         }
     }
