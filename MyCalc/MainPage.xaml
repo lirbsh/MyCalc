@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MyCalc.MainPage">
+    <ScrollView HorizontalOptions="Center">
+        <Grid x:Name="grdMain" RowSpacing="4" ColumnSpacing="4" VerticalOptions="Start" HorizontalOptions="Center"/>
+    </ScrollView>
+</ContentPage>
