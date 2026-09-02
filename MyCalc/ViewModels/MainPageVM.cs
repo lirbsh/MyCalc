@@ -7,7 +7,7 @@ namespace MyCalc.ViewModels
         {
             MainGrid mg = new(grdMain);
             Calculator calc = new();
-            mg.ButtonClicked += (s, data) => calc.UpdateDisplay(data); // OnButtonClicked;
+            mg.ButtonClicked += (s, data) => calc.UpdateDisplay(data); //  OnButtonClicked;
             calc.DisplayChanged += (s, data) => mg.Display = data;
         }
     }
